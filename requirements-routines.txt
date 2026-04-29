@@ -1,0 +1,8 @@
+# Dependencies for scripts run by Paperclip routines (e.g.
+# scripts/check_slos.py, scripts/run_hourly_slo_check.sh).
+#
+# Install in the routine runner with:
+#   python3 -m pip install --user -r requirements-routines.txt
+#
+# Keep minimal - these run on the agent runner, not in the application.
+requests>=2.32,<3
