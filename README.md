@@ -4,14 +4,14 @@
 
 ---
 
-[![Docker Image Version (tag)](https://img.shields.io/docker/v/hyukkyukang/raquel/latest)](https://img.shields.io/docker/v/hyukkyukang/raquel/latest)
-[![license](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/hyukkykuang/raquel/blob/main/LICENSE)
+[![Docker Image Version (tag)](https://img.shields.io/docker/v/anonymous/raquel/latest)](https://img.shields.io/docker/v/anonymous/raquel/latest)
+[![license](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ## 🚀 Getting Started
 
 ### 0. Docker Environment
 
-We provide pre-built Docker images for various environments on [Docker Hub](https://hub.docker.com/repository/docker/hyukkyukang/raquel/tags):
+We provide pre-built Docker images for various environments on Docker Hub:
 
 - `py3.13-cuda-12.8.1-cudnn-devel-ubuntu24.04`
 

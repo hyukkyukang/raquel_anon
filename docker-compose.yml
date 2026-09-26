@@ -1,6 +1,6 @@
 services:
   RAQUEL:
-    image: hyukkyukang/raquel:py3.14-cuda-12.8.1-cudnn-devel-ubuntu24.04
+    image: anonymous/raquel:py3.14-cuda-12.8.1-cudnn-devel-ubuntu24.04
     container_name: RAQUEL
     shm_size: 24gb
     ulimits:
